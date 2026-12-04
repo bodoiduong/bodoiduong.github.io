@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victor Duong · Portfolio</title>
+<meta name="description" content="Engineering portfolio of Victor Duong, Engineering Science (Biomedical) student at Simon Fraser University: embedded systems, digital design, and biomechanical design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, technical, plain — an engineer showing work, not selling.
+   IDEA: a drafting sheet — paper ground, ink linework, square corners, a title block per project.
+   PICTURE: a tendon-driven finger drawn in ink with the tendon in coral.
+   COLOUR and TYPE: drafting paper, graphite ink, coral tendon, slate-blue support; Sora + Source Sans 3.
+   LAYOUT: light hero with drawing, project list table, sticky title column + stat strip per project. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f2ec,#121417);--card:light-dark(#fffefb,#1a1d21);--ink:light-dark(#1e2228,#e8e6e1);
+--ink2:light-dark(#454b54,#bfc2c7);--ink3:light-dark(#757b84,#8d939b);--rule:light-dark(#d8d4ca,#2c3036);
+--grid:light-dark(rgba(60,80,120,.09),rgba(160,180,220,.07));
+--coral:light-dark(#e2553a,#ff7f62);--coralsoft:light-dark(#fbe6df,#3a221c);
+--slate:light-dark(#3a5a8c,#9ab6e4);--slatesoft:light-dark(#e4eaf4,#1f2a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,"Segoe UI",Arial,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+a{color:var(--slate);text-underline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 max(4vw,16px)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding:clamp(36px,6vw,72px) 0 clamp(36px,5vw,60px);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:20px 20px;border-bottom:2px solid var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kicker{color:var(--coral);font-weight:700;margin:0 0 10px;font-size:16px}
+.hero h1{font-size:clamp(42px,6.6vw,68px);letter-spacing:-.02em;margin-bottom:16px}
+.lede{font-size:18px;color:var(--ink2);max-width:62ch;margin:0 0 22px}
+.contact{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:16px}
+.contact b{font-weight:600;color:var(--ink3);margin-right:6px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.solid:hover{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn.line{color:var(--ink)}
+.btn.line:hover{border-color:var(--coral);color:var(--coral)}
+.sheet{background:var(--card);border:2px solid var(--ink);padding:8px;box-shadow:8px 8px 0 var(--rule)}
+.draw{width:100%;height:auto;display:block}
+.draw text{font:600 12px "Source Sans 3",Arial,sans-serif;fill:var(--ink3)}
+.ln{stroke:var(--ink)}.lt{stroke:var(--ink3)}
+.seg{fill:var(--slatesoft);stroke:var(--ink);stroke-width:1.6}
+.tendon{stroke:var(--coral);animation:pull 4s ease-in-out infinite alternate}
+@keyframes pull{from{stroke-dashoffset:0;stroke-dasharray:400 0}to{stroke-dashoffset:-24;stroke-dasharray:9 5}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.sheet{max-width:440px}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Biomedical · embedded · digital design</p>
+      <h1>Victor Duong</h1>
+      <p class="lede">Engineering Science (Biomedical Engineering) student at Simon Fraser University. I like work that crosses the line between hardware and software: wiring and debugging sensors, writing the firmware that reads them, and modelling the mechanics around them. Below are six projects, from a goal-line detection system to a tendon-driven prosthetic hand.</p>
+      <ul class="contact">
+        <li><b>GitHub</b><a href="https://github.com/bodoiduong">github.com/bodoiduong</a></li>
+        <li><b>Location</b>Coquitlam, BC</li>
+        <!-- Add: <li><b>Email</b><a href="mailto:you@sfu.ca">you@sfu.ca</a></li> -->
+        <!-- Add: <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/your-handle">linkedin.com/in/your-handle</a></li> -->
+      </ul>
+      <div class="btns">
+        <a class="btn solid" href="#projects">See projects</a>
+        <a class="btn line" href="https://github.com/bodoiduong">GitHub profile</a>
+        <!-- Add once resume.pdf is in the repo: <a class="btn line" href="resume.pdf">Resume PDF</a> -->
+      </div>
+    </div>
+    <div class="sheet">
+    <svg class="draw" viewBox="0 0 440 320" role="img" aria-label="Technical drawing of a tendon-driven finger with three joints and a coral tendon routed along the palm side">
+      <rect x="10" y="10" width="420" height="300" fill="none" class="lt" stroke-width="1"/>
+      <line x1="10" y1="276" x2="430" y2="276" class="lt"/>
+      <line x1="300" y1="276" x2="300" y2="310" class="lt"/>
+      <text x="22" y="297">TENDON-DRIVEN FINGER · STAGE 1</text>
+      <text x="312" y="297">15 POSES CHECKED</text>
+      <rect x="40" y="160" width="120" height="66" rx="4" class="seg"/>
+      <g transform="translate(160 192) rotate(-18)"><rect x="0" y="-22" width="96" height="44" rx="6" class="seg"/></g>
+      <g transform="translate(251 162) rotate(-42)"><rect x="0" y="-19" width="72" height="38" rx="6" class="seg"/></g>
+      <g transform="translate(304 114) rotate(-70)"><rect x="0" y="-16" width="56" height="32" rx="6" class="seg"/></g>
+      <path class="tendon" d="M48 214 L160 214 Q178 214 190 206 L254 182 Q270 174 280 160 L312 120 Q318 110 322 96" fill="none" stroke-width="3" stroke-linecap="round"/>
+      <g style="fill:var(--card)" class="ln" stroke-width="2"><circle cx="160" cy="192" r="8"/><circle cx="251" cy="162" r="7"/><circle cx="304" cy="114" r="6"/></g>
+      <g fill="none" class="lt" stroke-width="1" stroke-dasharray="3 4"><path d="M200 192 A40 40 0 0 0 197 176"/><path d="M285 162 A34 34 0 0 0 276 139"/><path d="M332 114 A28 28 0 0 0 318 90"/></g>
+      <text x="166" y="244">MCP</text><text x="238" y="206">PIP</text><text x="318" y="152">DIP</text>
+      <g class="lt" stroke-width="1"><line x1="40" y1="250" x2="160" y2="250"/><line x1="40" y1="244" x2="40" y2="256"/><line x1="160" y1="244" x2="160" y2="256"/></g>
+      <text x="84" y="268">PALM</text>
+      <text x="44" y="150" style="fill:var(--coral)">TENDON</text>
+    </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.plist{padding:clamp(36px,5vw,56px) 0 0}
+.plist h2{font-size:clamp(24px,3vw,30px);margin-bottom:14px}
+.rows{border-top:2px solid var(--ink)}
+.rows a{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) auto;gap:6px 20px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink);transition:background .15s,padding .15s}
+.rows a:hover{background:var(--card);padding-left:12px}
+.rows .t{font-family:Sora,Arial,sans-serif;font-weight:700;font-size:17px}
+.rows .s{color:var(--ink2);font-size:15px}
+.rows .arr{color:var(--coral);font-weight:700}
+@media(max-width:640px){.rows a{grid-template-columns:minmax(0,1fr) auto}.rows .s{grid-column:1;grid-row:2}.rows .arr{grid-row:1/3;grid-column:2}}
+</style>
+<nav class="plist wrap" id="projects" aria-label="Projects">
+  <h2>Projects</h2>
+  <div class="rows">
+    <a href="#truegoal"><span class="t">TRUE GOAL goal-line detector</span><span class="s">ENSC 351 · embedded Linux, IR sensors, CAD</span><span class="arr" aria-hidden="true">→</span></a>
+    <a href="#haven"><span class="t">HAVEN evacuation navigator</span><span class="s">1st place · SFU ESSS programming competition</span><span class="arr" aria-hidden="true">→</span></a>
+    <a href="#arm"><span class="t">Tendon-driven prosthetic arm</span><span class="s">In progress · parametric Python CAD</span><span class="arr" aria-hidden="true">→</span></a>
+    <a href="#riscv"><span class="t">Five-stage RISC-V simulator</span><span class="s">ENSC 254 · C, caches, branch prediction</span><span class="arr" aria-hidden="true">→</span></a>
+    <a href="#fpga"><span class="t">FPGA elevator controller</span><span class="s">ENSC 252 · VHDL on DE10-Standard</span><span class="arr" aria-hidden="true">→</span></a>
+    <a href="#lightdip"><span class="t">Light dip detector</span><span class="s">ENSC 351 · SPI ADC, POSIX threads</span><span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</nav>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:clamp(20px,4vw,52px);padding:clamp(44px,6vw,72px) max(4vw,16px) 0;max-width:1140px;margin:0 auto}
+.side{align-self:start}
+@media(min-width:900px){.side{position:sticky;top:24px}}
+.proj h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.01em}
+.ctx{font-size:15px;color:var(--ink2);margin:10px 0 12px}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border:1.5px solid currentColor;white-space:nowrap}
+.chip.c{color:var(--coral);background:var(--coralsoft)}
+.chip.g{color:var(--slate);background:var(--slatesoft)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));border:2px solid var(--ink);background:var(--card);margin:0 0 22px}
+.stats div{padding:12px 14px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.stats b{display:block;font-family:Sora,Arial,sans-serif;font-size:clamp(18px,2.2vw,22px);line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stats span{font-size:13px;color:var(--ink3)}
+.summary{font-size:18px;margin:0 0 6px}
+.lbl{font-family:Sora,Arial,sans-serif;font-size:14px;font-weight:700;color:var(--ink3);margin:18px 0 8px}
+ul.did{margin:0;padding-left:0;list-style:none}
+ul.did li{margin:0 0 9px;padding-left:22px;position:relative}
+ul.did li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;background:var(--coral);transform:rotate(45deg)}
+.note{font-size:15px;color:var(--ink2);border:1.5px dashed var(--ink3);padding:8px 14px;margin:16px 0 0}
+.more{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;font-weight:700;color:var(--ink);border:2px solid var(--ink);padding:0 16px;text-decoration:none;font-size:15px}
+.more:hover{border-color:var(--coral);color:var(--coral)}
+@media(max-width:900px){.proj{grid-template-columns:1fr}}
+</style>
+<main>
+<section class="proj" id="truegoal">
+  <div class="side"><h2>TRUE GOAL: hybrid goal-line detection</h2><p class="ctx">ENSC 351 Embedded Systems · team of four · Sep–Nov 2026</p><span class="chip g">Demonstrated end to end</span></div>
+  <div>
+    <div class="stats"><div><b>3 IR pairs</b><span>goal-line sensors, 3.3 V</span></div><div><b>10 ms</b><span>polling interval</span></div><div><b>1 s</b><span>detection window</span></div><div><b>50 ms</b><span>restore filter</span></div><div><b>4</b><span>enclosure revisions</span></div></div>
+    <p class="summary">A goal-line assistant for soccer on a BeagleY-AI. Infrared break-beams on the goal line flag a possible goal, a YOLO camera model checks the ball, and the system either awards the goal or hands the call to a referee dashboard with a replay.</p>
+    <p class="lbl">What I did</p>
+    <ul class="did">
+      <li>Wired three 3.3 V infrared break-beam pairs to a BeagleY-AI, tested each GPIO line with gpiomon, and traced a sensor wiring fault to a misplaced jumper.</li>
+      <li>Wrote the first C++ infrared detection module (with AI assistance): 10 ms polling, a 1 s detection window, and a 50 ms filter for beam restoration.</li>
+      <li>Designed the webcam mount and took the enclosure through four SolidWorks revisions, then 3D-printed both.</li>
+      <li>Wired the LEDs, buzzer and rotary encoder, and brought the board up headless over UART and SSH for the team's end-to-end demo.</li>
+    </ul>
+    <a class="more" href="https://github.com/AliAssi7/ENSC-351-Goal-line-Detector">Team repository →</a>
+  </div>
+</section>
+
+<section class="proj" id="haven">
+  <div class="side"><h2>HAVEN: tsunami evacuation navigator</h2><p class="ctx">SFU ESSS Engineering Competition, Programming · team of two · Nov 2026</p><span class="chip c">1st place</span></div>
+  <div>
+    <div class="stats"><div><b>1st place</b><span>first programming competition</span></div><div><b>7 hours</b><span>build time</span></div><div><b>783</b><span>automated tests</span></div><div><b>Dijkstra</b><span>routing algorithm</span></div></div>
+    <p class="summary">A web app that routes people to the nearest safe point during a tsunami.</p>
+    <p class="lbl">What I did</p>
+    <ul class="did">
+      <li>Chose Dijkstra's algorithm for a single search to the nearest safe point, with flood avoidance, an exact backup route, and elevation as a tie-breaker.</li>
+      <li>Wrote expected routes before any code existed, then validated routing behaviour against them with 783 automated tests.</li>
+      <li>Directed Claude Code agents to implement the app, built the presentation slides, and defended the design to the judges.</li>
+    </ul>
+    <a class="more" href="https://github.com/AdeebTarzi/Haven">Project repository →</a>
+  </div>
+</section>
+
+<section class="proj" id="arm">
+  <div class="side"><h2>Tendon-driven prosthetic arm and hand</h2><p class="ctx">Design project · stage 1 · ongoing</p><span class="chip g">Digitally modelled and checked</span></div>
+  <div>
+    <div class="stats"><div><b>11</b><span>drawing sheets</span></div><div><b>15</b><span>poses collision-checked</span></div><div><b>1 file</b><span>drives every output</span></div></div>
+    <p class="summary">A tendon-driven elbow, wrist, palm, four fingers and thumb, generated entirely from one measurements file so the design can be resized and re-checked quickly.</p>
+    <p class="lbl">What I did</p>
+    <ul class="did">
+      <li>Created 11 technical drawing sheets with joint stops based on human ranges of motion.</li>
+      <li>Wrote a Python script (trimesh, manifold3d) that produces the drawings, an interactive web demo and print-ready STL files from a single measurements file.</li>
+      <li>Checked the model for collisions across 15 poses and calculated cord take-up and release at each joint to inform motor selection.</li>
+      <li>Designed a low-cost single-finger test rig that prints without supports, to measure tendon travel before building the full hand.</li>
+    </ul>
+    <p class="note">Next: print and measure the one-finger rig, then a full-size build and motorization.</p>
+  </div>
+</section>
+
+<section class="proj" id="riscv">
+  <div class="side"><h2>Five-stage RISC-V pipeline simulator</h2><p class="ctx">ENSC 254 · team of four · July 2026</p><span class="chip g">10.94× simulated speedup</span></div>
+  <div>
+    <div class="stats"><div><b>488</b><span>cache configs swept</span></div><div><b>10.60×</b><span>best cache only</span></div><div><b>10.94×</b><span>cache + predictor</span></div><div><b>1.85M+</b><span>trace events verified</span></div></div>
+    <p class="summary">A cycle-accurate RISC-V pipeline in C, extended with a configurable cache and a tournament branch predictor, then tuned by sweeping hundreds of configurations.</p>
+    <p class="lbl">What I did</p>
+    <ul class="did">
+      <li>Co-developed the five-stage pipeline with data forwarding, load-use stalls and branch flushing.</li>
+      <li>Benchmarked 488 cache configurations; the best gave a 10.60× simulated speedup over the uncached baseline on a vector cross-product workload.</li>
+      <li>Evaluated a two-level cache with a tournament predictor, cutting simulated cycles from 26,935,748 to 2,461,100 (10.94×).</li>
+      <li>Verified identical ordered register writes and memory accesses across nine test inputs, more than 1.85 million events on the largest workload.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="proj" id="fpga">
+  <div class="side"><h2>FPGA elevator controller</h2><p class="ctx">ENSC 252 · Oct–Nov 2025</p><span class="chip g">Tested on hardware</span></div>
+  <div>
+    <div class="stats"><div><b>DE10-Standard</b><span>Altera FPGA board</span></div><div><b>50 MHz → 1 Hz</b><span>clock divider</span></div><div><b>VHDL</b><span>Quartus, ModelSim</span></div></div>
+    <p class="summary">An elevator controller in VHDL, verified in simulation and on the FPGA.</p>
+    <p class="lbl">What I did</p>
+    <ul class="did">
+      <li>Implemented a 50 MHz-to-1 Hz clock divider, latched floor requests, directional scheduling and a display driver.</li>
+      <li>Wrote component testbenches and checked mid-motion resets, out-of-range requests and new calls with the door open, using ModelSim waveforms and hardware tests.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="proj" id="lightdip">
+  <div class="side"><h2>Light dip detector</h2><p class="ctx">ENSC 351 · Fall 2026</p><span class="chip g">Runs on BeagleY-AI</span></div>
+  <div>
+    <div class="stats"><div><b>12-bit</b><span>MCP3208 ADC over SPI</span></div><div><b>POSIX</b><span>threaded sampling</span></div><div><b>UDP</b><span>remote commands</span></div></div>
+    <p class="summary">A multithreaded C program that spots sudden drops in ambient light while staying responsive to user input.</p>
+    <p class="lbl">What I did</p>
+    <ul class="did">
+      <li>Read a light sensor through a 12-bit MCP3208 ADC over SPI, using a moving baseline with separate trigger and reset thresholds to tell new dips from an ongoing one.</li>
+      <li>Split sampling, rotary-encoder input and UDP commands into POSIX threads so sampling never stalls while the user changes the LED's PWM blink rate.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<style>
+.band{padding:clamp(52px,7vw,84px) 0 8px}
+.band h2{font-size:clamp(24px,3vw,30px);margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);border-left:1px solid var(--rule)}
+.cards div{padding:18px 20px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--card)}
+.cards h3{font-size:16px;margin-bottom:4px}
+.cards .m{font-size:14px;color:var(--coral);font-weight:600;margin:0 0 8px}
+.cards p{margin:0;font-size:15px}
+@media(max-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+</style>
+<section class="band wrap" id="more">
+  <h2>More work</h2>
+  <div class="cards">
+    <div><h3>Reaction timer on ARM64</h3><p class="m">ENSC 351 · Fall 2026</p><p>Cross-compiled a C reaction game for ARM64 Debian; LED cues, joystick input, millisecond timing, tested on hardware over SSH.</p></div>
+    <div><h3>Hardware-aware matrix multiply</h3><p class="m">ENSC 254 · July 2026</p><p>Optimized a matrix kernel in stages with cache tiling, AVX2 vector operations and OpenMP, comparing thread counts on the lab CPU.</p></div>
+    <div><h3>Speech spectra and bandwidth</h3><p class="m">ENSC 380 · Fall 2026</p><p>FFT analysis in MATLAB; a 600 Hz cutoff kept speech intelligible with about 77% of the energy in 15% of the bandwidth.</p></div>
+    <div><h3>Joint loading and gait mechanics</h3><p class="m">BPK 201 · Fall 2026</p><p>Inverse-dynamics and inverted-pendulum models of the arm, ankle, balance and falls, including a 146.1 N·m ankle-moment estimate.</p></div>
+    <div><h3>Automatic wire-coiling machine</h3><p class="m">ENSC 100W · team of six · 2024</p><p>Modelled the mechanism in AutoCAD, iterated 3D-printed grips, and tested the prototype across three wire gauges.</p></div>
+    <div><h3>Mars resource consulting</h3><p class="m">SFU Engineering Competition · 2024</p><p>Report and pitch in under six hours on producing resources on Mars versus Earth resupply. Scored 93%.</p></div>
+  </div>
+</section>
+
+<section class="band wrap" id="skills">
+  <h2>Tools and skills</h2>
+  <div class="cards">
+    <div><h3>Embedded and firmware</h3><p>C, C++, embedded Linux, ARM64 cross-compilation, CMake, GPIO, SPI, UART, PWM, POSIX threads, UDP, SSH</p></div>
+    <div><h3>Digital and systems</h3><p>VHDL, Quartus Prime, ModelSim, RISC-V assembly, cache design, AVX2, OpenMP, Python, regression testing</p></div>
+    <div><h3>Analog and signals</h3><p>LTspice, op-amps, analog filters, BJT small-signal analysis, breadboarding, MATLAB, FFT, convolution</p></div>
+    <div><h3>Mechanical design</h3><p>SolidWorks, AutoCAD, assemblies and interference checks, engineering drawings, 3D printing, laser cutting</p></div>
+    <div><h3>Biomechanics</h3><p>Rigid-body and inverse-dynamics models, anthropometry, balance and gait, tendon-driven joint kinematics</p></div>
+    <div><h3>Communication</h3><p>Technical reports, design presentations, live demos and Q&amp;A, team coordination</p></div>
+  </div>
+</section>
+
+<style>
+footer{border-top:2px solid var(--ink);margin-top:56px;padding:22px 0 44px;font-size:14px;color:var(--ink3)}
+</style>
+<footer>
+  <div class="wrap">Victor Duong · <a href="https://github.com/bodoiduong">github.com/bodoiduong</a> · Updated December 2026</div>
+</footer>
+</body>
+</html>
