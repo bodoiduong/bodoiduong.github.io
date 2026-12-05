@@ -111,6 +111,7 @@ a{color:var(--slate);text-underline-offset:3px}
 <nav class="plist wrap" id="projects" aria-label="Projects">
   <h2>Projects</h2>
   <div class="rows">
+    <a href="#vgcteamlab"><span class="t">vgc-teamlab Pokémon team lab</span><span class="s">Personal project · simulation, ML, Python/JS</span><span class="arr" aria-hidden="true">→</span></a>
     <a href="#truegoal"><span class="t">TRUE GOAL goal-line detector</span><span class="s">ENSC 351 · embedded Linux, IR sensors, CAD</span><span class="arr" aria-hidden="true">→</span></a>
     <a href="#haven"><span class="t">HAVEN evacuation navigator</span><span class="s">1st place · SFU ESSS programming competition</span><span class="arr" aria-hidden="true">→</span></a>
     <a href="#arm"><span class="t">Tendon-driven prosthetic arm</span><span class="s">In progress · parametric Python CAD</span><span class="arr" aria-hidden="true">→</span></a>
@@ -144,6 +145,22 @@ ul.did li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;heig
 @media(max-width:900px){.proj{grid-template-columns:1fr}}
 </style>
 <main>
+<section class="proj" id="vgcteamlab">
+  <div class="side"><h2>vgc-teamlab: Pokémon VGC team lab</h2><p class="ctx">Personal project · Python, Node.js · Dec 2026</p><span class="chip g">Working web app</span></div>
+  <div>
+    <div class="stats"><div><b>857</b><span>real tournament teams</span></div><div><b>10.7k</b><span>human games learned from</span></div><div><b>50k+</b><span>self-play games</span></div><div><b>+7 pts</b><span>optimizer win-rate gain</span></div><div><b>39</b><span>automated tests</span></div></div>
+    <p class="summary">A tool that takes a Pokémon Champions doubles team, plays thousands of simulated games against real tournament teams, and recommends a better team, which four to bring, and how to play.</p>
+    <p class="lbl">What I did</p>
+    <ul class="did">
+      <li>Collected 857 team lists from 17 tournaments through the Limitless API and clustered them into 20 archetypes weighted by record.</li>
+      <li>Built battle bots on the Pokémon Showdown engine: a rule-based bot, a policy imitation-trained on 10.7k human games (NumPy, mirrored in JavaScript with parity tests), and a simultaneous-move search guided by a self-play value network.</li>
+      <li>Wrote a full-team optimizer for members, items, moves and stat spreads; it raised a Mega Tyranitar team from 76% to 83% against the meta, confirmed on fresh games with the strongest bot.</li>
+      <li>Checked results against expert play and fixed what didn't hold up, such as a missing Liquid Voice effect and a bring-4 rule that ignored support Pokémon, verifying each fix with A/B simulations.</li>
+      <li>Directed Claude agents to implement it, with a web app and command-line interface.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="proj" id="truegoal">
   <div class="side"><h2>TRUE GOAL: hybrid goal-line detection</h2><p class="ctx">ENSC 351 Embedded Systems · team of four · Sep–Nov 2026</p><span class="chip g">Demonstrated end to end</span></div>
   <div>
